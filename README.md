@@ -20,7 +20,7 @@ B.Tech CSE undergrad (MAKAUT) who founded and scaled **CampusHub** to 30,000+ or
 
 - **[CampusHub](https://campushub.site)** — Co-Founder & System Architect. Student platform with course resources, PYQ archives, and a monetization stack spanning ads, premium subscriptions, and a job board. Defended a 500,000+ request bot attack using Cloudflare Turnstile, server-side token validation, rate limiting, and token binding.
 - **[.anik](https://github.com/anikchak2002/aniklang)** — A custom programming language and compiler built from scratch in Python, with transliterated Bengali keywords (`dhoro` for variable declaration, `jodi` / `tahole` / `nahole` for if/then/else).
-- **FakeShield AI** — Fake review detection platform: React + Firebase frontend, Flask backend, Naive Bayes classifier, and a local LLM (via LM Studio) for authenticity scoring.
+- **[FakeShield AI](https://github.com/anikchak2002/fakeshieldai)** — Fake review detection platform: React + Firebase frontend, Flask backend, Naive Bayes classifier, and a local LLM (via LM Studio) for authenticity scoring.
 - **[indiaupdatenews](http://indiaupdatenews.com)** — News platform handling 10,000+ users daily.
 - **[craftsmodehandicraft.com](https://craftsmodehandicraft.com)** — Local e-commerce platform.
 
