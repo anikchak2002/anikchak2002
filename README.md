@@ -7,7 +7,7 @@ Software Engineer — Full-Stack, Mobile & Applied ML · Co-Founder, <a href="ht
 <p align="center">
 <a href="https://linkedin.com/in/anikchak2002">LinkedIn</a> ·
 <a href="mailto:anikchak2002@gmail.com">Email</a> ·
-<a href="https://campushub.site">campushub.site</a>
+<a href="https://campushubone.com">campushub.site</a>
 </p>
 
 ---
@@ -18,11 +18,13 @@ B.Tech CSE undergrad (MAKAUT) who founded and scaled **CampusHub** to 30,000+ or
 
 ### 🚀 Projects
 
-- **[CampusHub](https://campushub.site)** — Co-Founder & System Architect. Student platform with course resources, PYQ archives, and a monetization stack spanning ads, premium subscriptions, and a job board. Defended a 500,000+ request bot attack using Cloudflare Turnstile, server-side token validation, rate limiting, and token binding.
+- **[CampusHub](https://campushubone.com)** — Co-Founder & System Architect. Student platform with course resources, PYQ archives, and a monetization stack spanning ads, premium subscriptions, and a job board. Defended a 500,000+ request bot attack using Cloudflare Turnstile, server-side token validation, rate limiting, and token binding.
 - **[.anik](https://github.com/anikchak2002/aniklang)** — A custom programming language and compiler built from scratch in Python, with transliterated Bengali keywords (`dhoro` for variable declaration, `jodi` / `tahole` / `nahole` for if/then/else).
 - **[FakeShield AI](https://github.com/anikchak2002/fakeshieldai)** — Fake review detection platform: React + Firebase frontend, Flask backend, Naive Bayes classifier, and a local LLM (via LM Studio) for authenticity scoring.
 - **[indiaupdatenews](http://indiaupdatenews.com)** — News platform handling 10,000+ users daily.
 - **[craftsmodehandicraft.com](https://craftsmodehandicraft.com)** — Local e-commerce platform.
+- **[nutraura.in](https://nutraura.in/)** — Product catalog for an herbal and agricultural exporter.
+- **[instant-international.com](https://instant-international.com)** —  Chemical sourcing and distribution website.
 
 ### 💼 Experience
 
