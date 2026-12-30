@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Anik Chakraborty 👋</h1>
 
 <p align="center">
-Software Engineer — Full-Stack, Mobile & Applied ML · Co-Founder, <a href="https://campushub.site">CampusHub</a>
+Software Engineer — Full-Stack, Mobile & Applied ML · Co-Founder, <a href="https://campushubone.com">CampusHub</a>
 </p>
 
 <p align="center">
 <a href="https://linkedin.com/in/anikchak2002">LinkedIn</a> ·
 <a href="mailto:anikchak2002@gmail.com">Email</a> ·
-<a href="https://campushubone.com">campushub.site</a>
+<a href="https://campushubone.com">campushubone.com</a>
 </p>
 
 ---
